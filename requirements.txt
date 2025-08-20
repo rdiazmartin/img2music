@@ -1,0 +1,5 @@
+python-telegram-bot
+audiocraft
+torch
+langchain
+langchain-community
